@@ -1,0 +1,62 @@
+LAKSHAY KHURANA
+Oracle Utilities MDM / C2M / CC&B Developer | OUAF | SQL/PLSQL | Batch Automation
+Delhi NCR, India | +91 8588901992 | lakshay.khurana.iitm@gmail.com | LinkedIn | GitHub
+PROFESSIONAL SUMMARY
+• Oracle Utilities developer with hands-on experience configuring, customizing, and extending standard Oracle Utilities MDM,
+C2M, and CC&B capabilities for customer-specific metering, billing, and operational requirements.
+• Experienced in metering configuration across meters, devices, device configurations, measuring components, measurement
+types, Units of Measure (UOM), service points, facilities, device testing, validation, and measurement processing.
+• Skilled in OUAF components, Oracle SQL/PLSQL, CMA migrations, BI Publisher reporting, DBMS_SCHEDULER-based batch
+automation, environment validation, defect analysis, and production support.
+TECHNICAL SKILLS
+Oracle Utilities
+OUAF Components
+Database & Automation
+Reporting & Delivery
+Additional
+Oracle MDM, C2M, CC&B, OUAF, CMA, meter-data and billing processes, VEE, device and measurement
+configuration
+Business Objects, Business Services, Service Scripts, Plug-in Scripts, UI Maps, BPA Scripts, Portals, Zones,
+Algorithms, Batch Jobs
+Oracle SQL, PL/SQL, Oracle Database, DBMS_SCHEDULER, batch scheduling, validation queries, data extraction
+BI Publisher, Oracle SQL Developer, WinSCP, GitHub, Agile, SDLC, troubleshooting, release validation, production
+support
+Python, Java, C, C++, MySQL, HTML, CSS
+PROFESSIONAL EXPERIENCE
+Wipro Limited | Software Developer, Oracle Utilities | Jul 2025 - Present
+• Configure, customize, and extend Oracle Utilities MDM, C2M, and CC&B solutions to align standard Oracle product capabilities
+with customer-specific metering, billing, and operational requirements.
+• Implement metering configurations involving meters, devices, device configurations, measuring components, measurement
+types, Units of Measure, service points, and facilities.
+• Support meter and device testing, validation, measurement processing, and configuration activities across the meter lifecycle.
+• Develop customer-specific extensions using OUAF components, including Business Objects, Service Scripts, Plug-in Scripts, UI
+Maps, BPA Scripts, Portals, Zones, Algorithms, and batch processes.
+• Develop Oracle SQL/PLSQL queries, data-extraction logic, validation scripts, and BI Publisher reporting solutions for
+meter-related, facility, and operational processes.
+• Design and support recurring batch schedules using Oracle DBMS_SCHEDULER, including start-time logic, recurrence rules,
+monitoring, and failure troubleshooting.
+• Prepare, deploy, and validate CMA migration objects and custom components across development and test environments;
+support upgrades, release validation, defect analysis, root-cause investigation, and production support.
+Cognizant | Analyst Trainee | May 2025 - Jun 2025
+• Supported enterprise application analysis, testing coordination, requirements understanding, and software-delivery activities in
+an SDLC-based environment.
+Gema Education | Coding Instructor | Aug 2024 - May 2025
+• Delivered Python and Scratch programming sessions, created structured learning material, and guided learners through
+practical coding and problem-solving exercises.
+RELEVANT PROJECT EXPERIENCE
+Oracle Utilities Metering Configuration, Extensions and Batch Automation
+• Configured existing Oracle Utilities functionality for customer-specific use cases covering devices, device configurations,
+measuring components, measurement types, UOMs, service points, facilities, install events, meter reads, VEE, and batch
+processing.
+• Built and supported OUAF extensions, SQL reports, CMA migrations, technical documentation, validation scripts, batch
+schedules, and unit-test scenarios for development and deployment activities.
+JD Edwards Application and Report Development
+• Worked with Find/Browse, Fix/Inspect, Header Detail, and Headerless Detail forms; used Business Services, Named Event Rules,
+and Event Rules to develop report logic with level-break footers and grand totals.
+EDUCATION
+Bachelor of Computer Applications (BCA) | Guru Gobind Singh Indraprastha University | 2024 | 79.97%
+CERTIFICATIONS
+Snowflake SnowPro Core Certification | AWS Certified AI Practitioner | OCI AI Foundations Associate | Oracle Data Science
+Professional Certificate | HackerRank 3-Star Python | Cybersecurity Foundations
+PUBLICATIONS
+Mastering Scratch and JavaScript for Young Game Developers | Mastering Python: From Basics to Advance
